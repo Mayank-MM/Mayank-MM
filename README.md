@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Weather Forecasting Model<br>🌱 I’m currently learning React,Node.js<br>
+🌱 I’m currently learning React,Node.js<br>
 
 
 ## 🌐 Socials:
