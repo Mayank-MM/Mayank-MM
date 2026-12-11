@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning React,Node.js<br>
+Making a better place for me<br>
 
 
 ## 🌐 Socials:
